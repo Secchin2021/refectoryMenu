@@ -1,0 +1,1 @@
+ /Users/secchin/Desktop/refectory\ Menu/build/web/manifest.json:  /Users/secchin/Desktop/refectory\ Menu/web/manifest.json

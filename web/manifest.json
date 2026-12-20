@@ -1,0 +1,11 @@
+{
+  "name": "食堂メニュー",
+  "short_name": "食堂メニュー",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FEF7FF",
+  "theme_color": "#6750A4",
+  "description": "2階軽食・1階食堂・惣菜サラダバーのメニュー案内",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}

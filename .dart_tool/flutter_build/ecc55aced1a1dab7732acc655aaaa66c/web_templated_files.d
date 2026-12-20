@@ -1,0 +1,1 @@
+ /Users/secchin/Desktop/refectory\ Menu/build/web/flutter_bootstrap.js /Users/secchin/Desktop/refectory\ Menu/build/web/index.html:  /Users/secchin/Desktop/refectory\ Menu/web/index.html
